@@ -1,0 +1,3 @@
+# Runtime state of the live bot — never commit (counter, fills, equity marks).
+node/state.json
+node/bot-log.jsonl
